@@ -1,0 +1,218 @@
+{
+ "version": "1.0.0",
+ "frozen_from": "formulas of v1.0.0",
+ "note": "Expected values frozen from the v1.0.0 formulas; any change requires a deliberate re-freeze and a version bump.",
+ "cases": [
+  {
+   "name": "normal: SL08 single side 7 m x 30 m, 8 lx",
+   "model": {
+    "height": 8,
+    "watt": 90,
+    "flux": 16650,
+    "efficacy": 180
+   },
+   "inputs": {
+    "W": 7,
+    "S": 30,
+    "arr": "single",
+    "U": 0.42,
+    "K": 0.7,
+    "Et": 8,
+    "LPDmax": null
+   },
+   "minEff": 180,
+   "expected": {
+    "n": 1,
+    "Eav": 23.31,
+    "LPD": 0.42857142857142855,
+    "Smax": 87.4125,
+    "SH": 3.75,
+    "effOk": true,
+    "eavOk": true,
+    "lpdOk": null
+   }
+  },
+  {
+   "name": "normal: SL23 opposite 12 m pole, 10 lx, LPD limit 0.6",
+   "model": {
+    "height": 12,
+    "watt": 150,
+    "flux": 30000,
+    "efficacy": 200
+   },
+   "inputs": {
+    "W": 14,
+    "S": 40,
+    "arr": "opposite",
+    "U": 0.42,
+    "K": 0.7,
+    "Et": 10,
+    "LPDmax": 0.6
+   },
+   "minEff": 180,
+   "expected": {
+    "n": 2,
+    "Eav": 31.5,
+    "LPD": 0.5357142857142857,
+    "Smax": 126,
+    "SH": 3.3333333333333335,
+    "effOk": true,
+    "eavOk": true,
+    "lpdOk": true
+   }
+  },
+  {
+   "name": "boundary: efficacy exactly 180 = minimum passes",
+   "model": {
+    "height": 8,
+    "watt": 90,
+    "flux": 16650,
+    "efficacy": 180
+   },
+   "inputs": {
+    "W": 7,
+    "S": 30,
+    "arr": "single",
+    "U": 0.42,
+    "K": 0.7,
+    "Et": 8,
+    "LPDmax": null
+   },
+   "minEff": 180,
+   "expected": {
+    "n": 1,
+    "Eav": 23.31,
+    "LPD": 0.42857142857142855,
+    "Smax": 87.4125,
+    "SH": 3.75,
+    "effOk": true,
+    "eavOk": true,
+    "lpdOk": null
+   }
+  },
+  {
+   "name": "boundary: efficacy 179.99 fails 180",
+   "model": {
+    "height": 8,
+    "watt": 90,
+    "flux": 16650,
+    "efficacy": 179.99
+   },
+   "inputs": {
+    "W": 7,
+    "S": 30,
+    "arr": "single",
+    "U": 0.42,
+    "K": 0.7,
+    "Et": 8,
+    "LPDmax": null
+   },
+   "minEff": 180,
+   "expected": {
+    "n": 1,
+    "Eav": 23.31,
+    "LPD": 0.42857142857142855,
+    "Smax": 87.4125,
+    "SH": 3.75,
+    "effOk": false,
+    "eavOk": true,
+    "lpdOk": null
+   }
+  },
+  {
+   "name": "boundary: spacing 0.1% below Smax meets target",
+   "model": {
+    "height": 8,
+    "watt": 90,
+    "flux": 16650,
+    "efficacy": 180
+   },
+   "inputs": {
+    "W": 7,
+    "S": 87.3250875,
+    "arr": "single",
+    "U": 0.42,
+    "K": 0.7,
+    "Et": 8,
+    "LPDmax": null
+   },
+   "minEff": 180,
+   "expected": {
+    "n": 1,
+    "Eav": 8.008008008008007,
+    "LPD": 0.14723309446604171,
+    "Smax": 87.4125,
+    "SH": 10.9156359375,
+    "effOk": true,
+    "eavOk": true,
+    "lpdOk": null
+   }
+  },
+  {
+   "name": "over-limit: spacing 0.1% above Smax fails target",
+   "model": {
+    "height": 8,
+    "watt": 90,
+    "flux": 16650,
+    "efficacy": 180
+   },
+   "inputs": {
+    "W": 7,
+    "S": 87.49991249999998,
+    "arr": "single",
+    "U": 0.42,
+    "K": 0.7,
+    "Et": 8,
+    "LPDmax": null
+   },
+   "minEff": 180,
+   "expected": {
+    "n": 1,
+    "Eav": 7.992007992007992,
+    "LPD": 0.14693892244912657,
+    "Smax": 87.4125,
+    "SH": 10.937489062499997,
+    "effOk": true,
+    "eavOk": false,
+    "lpdOk": null
+   }
+  },
+  {
+   "name": "over-limit: LPD limit 0.1 W/m2 fails",
+   "model": {
+    "height": 8,
+    "watt": 90,
+    "flux": 16650,
+    "efficacy": 180
+   },
+   "inputs": {
+    "W": 7,
+    "S": 30,
+    "arr": "single",
+    "U": 0.42,
+    "K": 0.7,
+    "Et": 8,
+    "LPDmax": 0.1
+   },
+   "minEff": 180,
+   "expected": {
+    "n": 1,
+    "Eav": 23.31,
+    "LPD": 0.42857142857142855,
+    "Smax": 87.4125,
+    "SH": 3.75,
+    "effOk": true,
+    "eavOk": true,
+    "lpdOk": false
+   }
+  }
+ ],
+ "assertions": [
+  {
+   "name": "invalid zero road width returns null",
+   "fn": "none",
+   "args": [],
+   "expected": 0
+  }
+ ]
+}
