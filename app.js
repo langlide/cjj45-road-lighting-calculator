@@ -15,11 +15,11 @@ fetch('data/models.json').then(function (r) { return r.json(); }).then(function 
   $('#model').innerHTML = d.models.map(function (m) { return '<option value="' + m.code + '">' + m.code + ' · ' + esc(m.name_zh) + ' (' + m.p.height + ' m, ' + m.p.watt + ' W, ' + m.p.efficacy + ' lm/W)</option>'; }).join(''); run(); });
 function run() { if (!D) return; var m = D.models.find(function (x) { return x.code === $('#model').value; }); if (!m) return; var p = m.p;
   var inp = { W: +$('#w').value, S: +$('#s').value, arr: $('#arr').value, U: +$('#u').value, K: +$('#k').value, Et: +$('#et').value, LPDmax: $('#lpd').value === '' ? null : +$('#lpd').value };
-  var r = C.lightCalc(p, inp, D.min_efficacy); if (!r) { $('#out').innerHTML = '<p class="warn">请输入有效的路宽、杆距与目标照度。</p>'; return; }
+  var r = C.lightCalc(p, inp); if (!r) { $('#out').innerHTML = '<p class="warn">请输入有效的路宽、杆距与目标照度。</p>'; return; }
   var est = (m.photometry && m.photometry.roadway_estimates) || [];
   $('#out').innerHTML = '<div class="card"><h3>' + m.code + ' · ' + esc(m.name_zh) + ' / ' + esc(m.name_en) + '</h3><p>' + pageLinks(m) + ' · ' + esc(m.standard_zh) + '</p>' +
   '<table><tr><td>langlide.com 参数 (generation ' + esc(m.generation) + ')</td><td>杆高 ' + p.height + ' m · ' + p.watt + ' W · ' + p.flux + ' lm · ' + p.efficacy + ' lm/W · ' + (p.cct === undefined ? '' : p.cct + ' K') + ' · ' + esc(p.ies_type || '') + '</td></tr>' +
-  '<tr><td>整灯光效 ≥ ' + D.min_efficacy + ' lm/W (catalog 公布最低值)</td><td>' + okb(r.effOk) + '</td></tr>' +
+  '<tr><td>整灯光效达标口径 ≥ ' + C.MIN_EFFICACY + ' lm/W（含 180，固定口径）</td><td>' + okb(r.effOk) + '</td></tr>' +
   '<tr><td>维持平均照度 Eav = Φ·N·U·K/(W·S)</td><td>' + f2(r.Eav) + ' lx vs 目标 ' + inp.Et + ' lx → ' + okb(r.eavOk) + '</td></tr>' +
   '<tr><td>照明功率密度 LPD = P·N/(W·S)</td><td>' + f2(r.LPD, 3) + ' W/m² ' + (inp.LPDmax !== null ? 'vs 上限 ' + inp.LPDmax + ' → ' + okb(r.lpdOk) : '(未输入上限 no limit entered)') + '</td></tr>' +
   '<tr><td>满足目标照度的最大杆距</td><td>' + f2(r.Smax, 1) + ' m</td></tr><tr><td>间距/杆高 S/H</td><td>' + f2(r.SH) + '</td></tr></table>' +
