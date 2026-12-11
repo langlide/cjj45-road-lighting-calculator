@@ -1,7 +1,7 @@
 /* LANGLIDE CJJ 45 road lighting estimator - pure calculation core (browser + node). Preliminary estimate only. */
 (function (root) {
   'use strict';
-  var VERSION = '1.1.0';
+  var VERSION = '1.1.1';
   // lumen method; inp: {W road width m, S spacing m, arr 'single'|'opposite'|'staggered', U utilisation, K maintenance, Et target lx, LPDmax or null}
   var MIN_EFFICACY = 180;   // FIXED acceptance criterion: efficacy >= 180 lm/W (inclusive)
   function lightCalc(p, inp, minEff) {
