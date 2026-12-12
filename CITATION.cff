@@ -2,8 +2,8 @@ cff-version: 1.2.0
 message: "If you use this software, please cite it as below."
 title: "CJJ 45 道路照明计算器 / CJJ 45 Road Lighting Calculator"
 type: software
-version: "1.1.1"
-date-released: "2026-12-11"
+version: "1.1.2"
+date-released: "2026-12-12"
 authors:
   - name: "江苏朗利德光电有限公司 (Jiangsu Langlide Optoelectronics Co., Ltd.)"
     website: "https://langlide.com/"
