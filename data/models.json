@@ -1,7 +1,7 @@
 {
- "generation": "106",
- "release_id": "6e72cde0-66e8-56f9-8a22-12486148b300",
- "version": "1.1.2",
+ "generation": "107",
+ "release_id": "fdc65937-293e-5a64-84f0-e218d9d44b68",
+ "version": "1.1.3",
  "min_efficacy": 180,
  "source": "https://langlide.com/ai/catalog.json",
  "models": [
@@ -15,7 +15,7 @@
    "standard_en": "CJJ 45 urban road lighting; GB/T 13912-2020 galvanizing; GB/T 28181 video networking",
    "url_zh": "https://langlide.com/products/ai-smart-street-lights",
    "url_en": "https://langlide.com/en/products/ai-smart-street-lights",
-   "generation": "106",
+   "generation": "107",
    "p": {
     "height": 8,
     "arm": 1.5,
@@ -136,7 +136,7 @@
    "standard_en": "CJJ 45 urban road lighting design; GB/T 13912-2020 galvanizing",
    "url_zh": "https://langlide.com/products/high-mast-lights",
    "url_en": "https://langlide.com/en/products/high-mast-lights",
-   "generation": "106",
+   "generation": "107",
    "p": {
     "height": 25,
     "wall": 10,
@@ -254,7 +254,7 @@
    "standard_en": "CJJ 45 urban road lighting design; GB/T 13912-2020 galvanizing",
    "url_zh": "https://langlide.com/products/split-ai-solar-street-lights",
    "url_en": "https://langlide.com/en/products/split-ai-solar-street-lights",
-   "generation": "106",
+   "generation": "107",
    "p": {
     "height": 8,
     "arm": 1.5,
@@ -374,7 +374,7 @@
    "standard_en": "CJJ 45 urban road lighting design; GB/T 13912-2020 galvanizing",
    "url_zh": "https://langlide.com/products/all-in-one-ai-solar-street-lights",
    "url_en": "https://langlide.com/en/products/all-in-one-ai-solar-street-lights",
-   "generation": "106",
+   "generation": "107",
    "p": {
     "height": 6,
     "arm": 0.8,
@@ -494,7 +494,7 @@
    "standard_en": "CJJ 45 urban road lighting design; GB/T 13912-2020 galvanizing",
    "url_zh": "https://langlide.com/products/courtyard-lights",
    "url_en": "https://langlide.com/en/products/courtyard-lights",
-   "generation": "106",
+   "generation": "107",
    "p": {
     "height": 4,
     "wall": 3.5,
@@ -612,7 +612,7 @@
    "standard_en": "Apply CJJ 45 and the applicable provisions of GB 55011 to the road layout. Check the structure, wind actions and footing under GB 55001, GB 55006, GB 50009, GB 50017 and GB 50007. Specify hot-dip galvanizing to GB/T 13912. Apply the relevant provisions of GB 39752, GB 44263 and GB/T 18487.1 to AC charging and GB/T 20234.2 to the vehicle connector. Use editions and amendments in force for the project.",
    "url_zh": "https://langlide.com/products/smart-light/sl21-campus-double-arm",
    "url_en": "https://langlide.com/en/products/smart-light/sl21-campus-double-arm",
-   "generation": "106",
+   "generation": "107",
    "p": {
     "height": 9,
     "arm": 1.2,
@@ -727,7 +727,7 @@
    "standard_en": "GB 55001-2021, GB 55003-2021, GB 55006-2021, GB 55024-2022, GB 50009-2012, GB 50017-2017, CJ/T 527-2018, CJJ 45-2015, GB/T 13912-2020, GB/T 40994-2021, GB/T 18487.1-2023, GB/T 20234.2-2015, GB/T 28181-2022",
    "url_zh": "https://langlide.com/products/smart-light/sl22-chamfer-blade-campus",
    "url_en": "https://langlide.com/en/products/smart-light/sl22-chamfer-blade-campus",
-   "generation": "106",
+   "generation": "107",
    "p": {
     "height": 9,
     "arm": 1.8,
@@ -846,7 +846,7 @@
    "standard_en": "CJJ 45-2015, CJJ 89-2012",
    "url_zh": "https://langlide.com/products/smart-light/sl23-expressway-slotted-column",
    "url_en": "https://langlide.com/en/products/smart-light/sl23-expressway-slotted-column",
-   "generation": "106",
+   "generation": "107",
    "p": {
     "height": 12,
     "arm": 1.6,
@@ -965,7 +965,7 @@
    "standard_en": "CJJ 45-2015, CJJ 89-2012, GB/T 40994-2021, GB 55001-2021, GB 50009-2012, GB 50017-2017, GB 55003-2021, GB 50007-2011, GB 50205-2020, GB/T 13912-2020, GB/T 7000.1-2023, GB 7000.203-2013, GB/T 5700-2023, GB 50169-2016, GB/T 28181-2022",
    "url_zh": "https://langlide.com/products/smart-light/upturned-eave-campus-median",
    "url_en": "https://langlide.com/en/products/smart-light/upturned-eave-campus-median",
-   "generation": "106",
+   "generation": "107",
    "p": {
     "height": 9,
     "arm": 2.1,
@@ -1077,6 +1077,125 @@
    }
   },
   {
+   "code": "LLD-SL25",
+   "category": "smart-light",
+   "pillar": "lighting",
+   "name_zh": "12米150瓦双层飞翼快速路智慧杆",
+   "name_en": "12 m 150 W Twin-Fin Expressway Smart Pole",
+   "standard_zh": "CJJ 45-2015、CJJ 89-2012、GB/T 40994-2021、GB/T 28181-2022、GB 50009-2012、GB 55001-2021、GB 55003-2021、GB 55006-2021、GB 50017-2017、GB 50205-2020、GB/T 13912-2020、GB 55024-2022、GB 50169-2016、GB/T 7000.1-2023、GB 7000.203-2013、GB/T 5700-2023",
+   "standard_en": "CJJ 45-2015, CJJ 89-2012, GB/T 40994-2021, GB/T 28181-2022, GB 50009-2012, GB 55001-2021, GB 55003-2021, GB 55006-2021, GB 50017-2017, GB 50205-2020, GB/T 13912-2020, GB 55024-2022, GB 50169-2016, GB/T 7000.1-2023, GB 7000.203-2013, GB/T 5700-2023",
+   "url_zh": "https://langlide.com/products/smart-light/swept-wing-expressway-radar",
+   "url_en": "https://langlide.com/en/products/smart-light/swept-wing-expressway-radar",
+   "generation": "107",
+   "p": {
+    "height": 12,
+    "arm": 2.4,
+    "wall": 5.5,
+    "wind": 40,
+    "flange": 470,
+    "flange_thick": 25,
+    "bolt_count": 8,
+    "bolt_dia": 24,
+    "bolt_circle": 390,
+    "anchor_embed": 1250,
+    "anchor_grade": "45_STEEL_8.8",
+    "steel_grade": "Q355B",
+    "pole_section": "TAPERED_ROUND",
+    "top_dia": 120,
+    "bot_dia": 280,
+    "wind_area": 1.05,
+    "base_moment": 50,
+    "watt": 150,
+    "efficacy": 200,
+    "flux": 30000,
+    "cct": 4000,
+    "ies_type": "Type III-M",
+    "ulor": 0,
+    "ip": "IP66",
+    "net_weight": 410
+   },
+   "units": {
+    "height": "m",
+    "arm": "m",
+    "wall": "mm",
+    "wind": "m/s",
+    "flange": "mm",
+    "flange_thick": "mm",
+    "bolt_count": "颗",
+    "bolt_dia": "mm",
+    "bolt_circle": "mm",
+    "anchor_embed": "mm",
+    "anchor_grade": "",
+    "steel_grade": "",
+    "pole_section": "",
+    "top_dia": "mm",
+    "bot_dia": "mm",
+    "wind_area": "m²",
+    "base_moment": "kN·m",
+    "watt": "W",
+    "efficacy": "lm/W",
+    "flux": "lm",
+    "cct": "K",
+    "ies_type": "",
+    "ulor": "%",
+    "ip": "",
+    "net_weight": "kg"
+   },
+   "files": {
+    "anchor-template.dxf": "https://langlide.com/files/LLD-SL25/anchor-template.dxf",
+    "en.md": "https://langlide.com/files/LLD-SL25/en.md",
+    "en.pdf": "https://langlide.com/files/LLD-SL25/en.pdf",
+    "engineering-pack-v3.zip": "https://langlide.com/files/LLD-SL25/engineering-pack-v3.zip",
+    "engineering-pack-v4.zip": "https://langlide.com/files/LLD-SL25/engineering-pack-v4.zip",
+    "engineering-pack.zip": "https://langlide.com/files/LLD-SL25/engineering-pack.zip",
+    "interface-spec.xlsx": "https://langlide.com/files/LLD-SL25/interface-spec.xlsx",
+    "load-calc.xlsx": "https://langlide.com/files/LLD-SL25/load-calc.xlsx",
+    "model-3d.obj": "https://langlide.com/files/LLD-SL25/model-3d.obj",
+    "model-bim.ifc": "https://langlide.com/files/LLD-SL25/model-bim.ifc",
+    "optics.ies": "https://langlide.com/files/LLD-SL25/optics.ies",
+    "optics.ldt": "https://langlide.com/files/LLD-SL25/optics.ldt",
+    "outline.dxf": "https://langlide.com/files/LLD-SL25/outline.dxf",
+    "outline.svg": "https://langlide.com/files/LLD-SL25/outline.svg",
+    "spec-content.json": "https://langlide.com/files/LLD-SL25/spec-content.json",
+    "spec-dataset.json": "https://langlide.com/files/LLD-SL25/spec-dataset.json",
+    "tender-spec-en.docx": "https://langlide.com/files/LLD-SL25/tender-spec-en.docx",
+    "tender-spec-zh.docx": "https://langlide.com/files/LLD-SL25/tender-spec-zh.docx",
+    "zh.md": "https://langlide.com/files/LLD-SL25/zh.md",
+    "zh.pdf": "https://langlide.com/files/LLD-SL25/zh.pdf"
+   },
+   "photometry": {
+    "distribution": "Type III-M",
+    "peak_cd": 18186.5,
+    "ulor_pct": 0.0,
+    "roadway_estimates": [
+     {
+      "layout_zh": "单侧布灯（标称工况）",
+      "layout_en": "Single-Sided (Nominal)",
+      "road_width_m": 12.0,
+      "spacing_m": 32.0,
+      "e_avg_lx": 33.5,
+      "u0": 0.55
+     },
+     {
+      "layout_zh": "双侧对称布灯",
+      "layout_en": "Opposite Layout",
+      "road_width_m": 16.2,
+      "spacing_m": 32.0,
+      "e_avg_lx": 64.2,
+      "u0": 0.72
+     },
+     {
+      "layout_zh": "双侧交错布灯",
+      "layout_en": "Staggered Layout",
+      "road_width_m": 13.8,
+      "spacing_m": 36.8,
+      "e_avg_lx": 57.7,
+      "u0": 0.76
+     }
+    ]
+   }
+  },
+  {
    "code": "LLD-HM22",
    "category": "high-mast",
    "pillar": "lighting",
@@ -1086,7 +1205,7 @@
    "standard_en": "Specify the lowering assembly to GB/T 26943-2011 and CJ/T 457-2014. Verify structural actions and steelwork under GB 55001, GB 55006, GB 50009 and GB 50017, foundations under GB 55003 and GB 50007, and galvanizing under GB/T 13912. Apply GB/T 24969 by service-area zone, CJJ 45 at urban road interfaces and GB/T 5700 for field lighting measurements.",
    "url_zh": "https://langlide.com/products/high-mast/service-yard-20m-600w",
    "url_en": "https://langlide.com/en/products/high-mast/service-yard-20m-600w",
-   "generation": "106",
+   "generation": "107",
    "p": {
     "height": 20,
     "wall": 8,
@@ -1200,7 +1319,7 @@
    "standard_en": "GB 55001, GB 55003, GB 55006, GB 50009, GB 50007, GB 50017, GB/T 1591, GB/T 13912, GB/T 26943-2011, GB/T 24969, CJJ 45, JTG/T 3673-2025",
    "url_zh": "https://langlide.com/products/high-mast/interchange-35m-1600w",
    "url_en": "https://langlide.com/en/products/high-mast/interchange-35m-1600w",
-   "generation": "106",
+   "generation": "107",
    "p": {
     "height": 35,
     "wall": 12,
@@ -1316,7 +1435,7 @@
    "standard_en": "CJ/T 3076, GB 55001-2021",
    "url_zh": "https://langlide.com/products/high-mast/plaza-15m-450w",
    "url_en": "https://langlide.com/en/products/high-mast/plaza-15m-450w",
-   "generation": "106",
+   "generation": "107",
    "p": {
     "height": 15,
     "wall": 7,
@@ -1434,7 +1553,7 @@
    "standard_en": "CJJ 45-2015, CJJ 89-2012, CJ/T 3076, GB 55001-2021, GB 50009-2012, GB 55006-2021, GB 50017-2017, GB 50205-2020, GB/T 13912-2020, GB 55003-2021, GB 50007-2011, GB 50202-2018, GB 55008-2021, GB 50204-2015, GB 55024-2022, GB 50169-2016, GB/T 7000.1-2023, GB 7000.203-2013, GB/T 5700-2023, ANSI/IES LM-63-19",
    "url_zh": "https://langlide.com/products/high-mast/interchange-ramp-asymmetric-cutoff",
    "url_en": "https://langlide.com/en/products/high-mast/interchange-ramp-asymmetric-cutoff",
-   "generation": "106",
+   "generation": "107",
    "p": {
     "height": 18,
     "wall": 8,
@@ -1541,6 +1660,120 @@
    }
   },
   {
+   "code": "LLD-HM28",
+   "category": "high-mast",
+   "pillar": "lighting",
+   "name_zh": "25米1000瓦编组站升降式高杆灯",
+   "name_en": "25 m 1000 W Lowering Rail Yard High Mast",
+   "standard_zh": "CJ/T 3076、GB 55001-2021、GB 55003-2021、GB 55006-2021、GB 55008-2021、GB 55024-2022、GB 50009-2012、GB 50017-2017、GB 50205-2020、GB 50202-2018、GB/T 1591、GB/T 13912-2020、GB/T 7000.1-2023、GB/T 5700-2023、GB 50169-2016",
+   "standard_en": "CJ/T 3076, GB 55001-2021, GB 55003-2021, GB 55006-2021, GB 55008-2021, GB 55024-2022, GB 50009-2012, GB 50017-2017, GB 50205-2020, GB 50202-2018, GB/T 1591, GB/T 13912-2020, GB/T 7000.1-2023, GB/T 5700-2023, GB 50169-2016",
+   "url_zh": "https://langlide.com/products/high-mast/rail-yard-wide-flood",
+   "url_en": "https://langlide.com/en/products/high-mast/rail-yard-wide-flood",
+   "generation": "107",
+   "p": {
+    "height": 25,
+    "wall": 10,
+    "wind": 38,
+    "flange": 820,
+    "flange_thick": 36,
+    "bolt_count": 12,
+    "bolt_dia": 30,
+    "bolt_circle": 700,
+    "anchor_embed": 1500,
+    "anchor_grade": "45_STEEL_8.8",
+    "steel_grade": "Q355B",
+    "pole_section": "POLYGONAL_16",
+    "top_dia": 200,
+    "bot_dia": 540,
+    "wind_area": 1.6,
+    "watt": 1000,
+    "efficacy": 190,
+    "flux": 190000,
+    "cct": 4000,
+    "ies_type": "Type V",
+    "ulor": 0,
+    "ip": "IP66",
+    "net_weight": 2450
+   },
+   "units": {
+    "height": "m",
+    "wall": "mm",
+    "wind": "m/s",
+    "flange": "mm",
+    "flange_thick": "mm",
+    "bolt_count": "颗",
+    "bolt_dia": "mm",
+    "bolt_circle": "mm",
+    "anchor_embed": "mm",
+    "anchor_grade": "",
+    "steel_grade": "",
+    "pole_section": "",
+    "top_dia": "mm",
+    "bot_dia": "mm",
+    "wind_area": "m²",
+    "watt": "W",
+    "efficacy": "lm/W",
+    "flux": "lm",
+    "cct": "K",
+    "ies_type": "",
+    "ulor": "%",
+    "ip": "",
+    "net_weight": "kg"
+   },
+   "files": {
+    "anchor-template.dxf": "https://langlide.com/files/LLD-HM28/anchor-template.dxf",
+    "en.md": "https://langlide.com/files/LLD-HM28/en.md",
+    "en.pdf": "https://langlide.com/files/LLD-HM28/en.pdf",
+    "engineering-pack-v3.zip": "https://langlide.com/files/LLD-HM28/engineering-pack-v3.zip",
+    "engineering-pack-v4.zip": "https://langlide.com/files/LLD-HM28/engineering-pack-v4.zip",
+    "engineering-pack.zip": "https://langlide.com/files/LLD-HM28/engineering-pack.zip",
+    "load-calc.xlsx": "https://langlide.com/files/LLD-HM28/load-calc.xlsx",
+    "model-3d.obj": "https://langlide.com/files/LLD-HM28/model-3d.obj",
+    "model-bim.ifc": "https://langlide.com/files/LLD-HM28/model-bim.ifc",
+    "optics.ies": "https://langlide.com/files/LLD-HM28/optics.ies",
+    "optics.ldt": "https://langlide.com/files/LLD-HM28/optics.ldt",
+    "outline.dxf": "https://langlide.com/files/LLD-HM28/outline.dxf",
+    "outline.svg": "https://langlide.com/files/LLD-HM28/outline.svg",
+    "spec-content.json": "https://langlide.com/files/LLD-HM28/spec-content.json",
+    "spec-dataset.json": "https://langlide.com/files/LLD-HM28/spec-dataset.json",
+    "tender-spec-en.docx": "https://langlide.com/files/LLD-HM28/tender-spec-en.docx",
+    "tender-spec-zh.docx": "https://langlide.com/files/LLD-HM28/tender-spec-zh.docx",
+    "zh.md": "https://langlide.com/files/LLD-HM28/zh.md",
+    "zh.pdf": "https://langlide.com/files/LLD-HM28/zh.pdf"
+   },
+   "photometry": {
+    "distribution": "Type V",
+    "peak_cd": 12642.2,
+    "ulor_pct": 0.0,
+    "roadway_estimates": [
+     {
+      "layout_zh": "广场单排阵",
+      "layout_en": "Plaza Linear Array",
+      "road_width_m": 36.0,
+      "spacing_m": 55.0,
+      "e_avg_lx": 46.1,
+      "u0": 0.53
+     },
+     {
+      "layout_zh": "广场对称阵",
+      "layout_en": "Plaza Opposite Grid",
+      "road_width_m": 54.0,
+      "spacing_m": 55.0,
+      "e_avg_lx": 46.7,
+      "u0": 0.57
+     },
+     {
+      "layout_zh": "交错方阵布塔",
+      "layout_en": "Staggered Apron Grid",
+      "road_width_m": 48.6,
+      "spacing_m": 63.2,
+      "e_avg_lx": 44.5,
+      "u0": 0.62
+     }
+    ]
+   }
+  },
+  {
    "code": "LLD-SS23",
    "category": "split-solar",
    "pillar": "lighting",
@@ -1550,7 +1783,7 @@
    "standard_en": "Apply GB 55011-2021 and CJJ 45-2015 to road lighting design and CJJ 89-2012 to installation acceptance. Verify structural actions and steelwork to GB 55001-2021, GB 50009-2012 and GB 50017-2017, and foundations to GB 55003-2021. Assess galvanizing by steel thickness under GB/T 13912-2020.",
    "url_zh": "https://langlide.com/products/split-solar/ss23-cold-climate-arterial",
    "url_en": "https://langlide.com/en/products/split-solar/ss23-cold-climate-arterial",
-   "generation": "106",
+   "generation": "107",
    "p": {
     "height": 10,
     "arm": 1.8,
@@ -1662,7 +1895,7 @@
    "standard_en": "GB/T 24460-2025, CJJ 45-2015, GB 55011-2021, GB 55001-2021, GB 55003-2021, GB 55006-2021, GB 50009-2012, GB 50017-2017, GB 50007-2011, GB/T 13912-2020, GB/T 4208-2017",
    "url_zh": "https://langlide.com/products/split-solar/ss24-township-road",
    "url_en": "https://langlide.com/en/products/split-solar/ss24-township-road",
-   "generation": "106",
+   "generation": "107",
    "p": {
     "height": 7,
     "arm": 1.2,
@@ -1780,7 +2013,7 @@
    "standard_en": "CJJ 45-2015, CJJ 89-2012",
    "url_zh": "https://langlide.com/products/split-solar/ss25-monsoon-reserve",
    "url_en": "https://langlide.com/en/products/split-solar/ss25-monsoon-reserve",
-   "generation": "106",
+   "generation": "107",
    "p": {
     "height": 8,
     "arm": 1,
@@ -1900,7 +2133,7 @@
    "standard_en": "CJJ 45-2015, CJJ 89-2012, GB 55001-2021, GB 50009-2012, GB 55003-2021, GB 55006-2021, GB 55008-2021, GB 50017-2017, GB 50205-2020, GB/T 13912-2020, GB/T 5700-2023, GB/T 7000.1-2023, GB 7000.203-2013, GB/T 4208, IEC 61215, IEC 61730, GB 50169-2016",
    "url_zh": "https://langlide.com/products/split-solar/narrow-rural-lane",
    "url_en": "https://langlide.com/en/products/split-solar/narrow-rural-lane",
-   "generation": "106",
+   "generation": "107",
    "p": {
     "height": 6,
     "arm": 0.8,
@@ -2005,6 +2238,120 @@
    }
   },
   {
+   "code": "LLD-SS27",
+   "category": "split-solar",
+   "pillar": "lighting",
+   "name_zh": "10米120瓦工业园区中央分隔带双臂分体式太阳能路灯",
+   "name_en": "10 m 120 W Twin-Arm Split Solar Street Light",
+   "standard_zh": "CJJ 45-2015、CJJ 89-2012、GB/T 5700-2023、GB 55001-2021、GB 50009-2012、GB 55006-2021、GB 50017-2017、GB 50205-2020、GB/T 13912-2020、GB 55003-2021、GB 50007-2011、GB 55008-2021、GB/T 7000.1-2023、GB 7000.203-2013、GB/T 4208、IEC 61215、IEC 61730、IEC 62619",
+   "standard_en": "CJJ 45-2015, CJJ 89-2012, GB/T 5700-2023, GB 55001-2021, GB 50009-2012, GB 55006-2021, GB 50017-2017, GB 50205-2020, GB/T 13912-2020, GB 55003-2021, GB 50007-2011, GB 55008-2021, GB/T 7000.1-2023, GB 7000.203-2013, GB/T 4208, IEC 61215, IEC 61730, IEC 62619",
+   "url_zh": "https://langlide.com/products/split-solar/industrial-median-twin-arm",
+   "url_en": "https://langlide.com/en/products/split-solar/industrial-median-twin-arm",
+   "generation": "107",
+   "p": {
+    "height": 10,
+    "arm": 1.6,
+    "wall": 5,
+    "wind": 35,
+    "flange": 410,
+    "flange_thick": 22,
+    "bolt_count": 6,
+    "bolt_dia": 24,
+    "bolt_circle": 330,
+    "anchor_embed": 1150,
+    "anchor_grade": "45_STEEL_8.8",
+    "steel_grade": "Q355B",
+    "pole_section": "TAPERED_ROUND",
+    "top_dia": 96,
+    "bot_dia": 240,
+    "watt": 120,
+    "efficacy": 190,
+    "flux": 22800,
+    "cct": 4000,
+    "ies_type": "Type III-M",
+    "ulor": 0,
+    "ip": "IP66",
+    "net_weight": 302
+   },
+   "units": {
+    "height": "m",
+    "arm": "m",
+    "wall": "mm",
+    "wind": "m/s",
+    "flange": "mm",
+    "flange_thick": "mm",
+    "bolt_count": "颗",
+    "bolt_dia": "mm",
+    "bolt_circle": "mm",
+    "anchor_embed": "mm",
+    "anchor_grade": "",
+    "steel_grade": "",
+    "pole_section": "",
+    "top_dia": "mm",
+    "bot_dia": "mm",
+    "watt": "W",
+    "efficacy": "lm/W",
+    "flux": "lm",
+    "cct": "K",
+    "ies_type": "",
+    "ulor": "%",
+    "ip": "",
+    "net_weight": "kg"
+   },
+   "files": {
+    "anchor-template.dxf": "https://langlide.com/files/LLD-SS27/anchor-template.dxf",
+    "en.md": "https://langlide.com/files/LLD-SS27/en.md",
+    "en.pdf": "https://langlide.com/files/LLD-SS27/en.pdf",
+    "engineering-pack-v3.zip": "https://langlide.com/files/LLD-SS27/engineering-pack-v3.zip",
+    "engineering-pack-v4.zip": "https://langlide.com/files/LLD-SS27/engineering-pack-v4.zip",
+    "engineering-pack.zip": "https://langlide.com/files/LLD-SS27/engineering-pack.zip",
+    "load-calc.xlsx": "https://langlide.com/files/LLD-SS27/load-calc.xlsx",
+    "model-3d.obj": "https://langlide.com/files/LLD-SS27/model-3d.obj",
+    "model-bim.ifc": "https://langlide.com/files/LLD-SS27/model-bim.ifc",
+    "optics.ies": "https://langlide.com/files/LLD-SS27/optics.ies",
+    "optics.ldt": "https://langlide.com/files/LLD-SS27/optics.ldt",
+    "outline.dxf": "https://langlide.com/files/LLD-SS27/outline.dxf",
+    "outline.svg": "https://langlide.com/files/LLD-SS27/outline.svg",
+    "spec-content.json": "https://langlide.com/files/LLD-SS27/spec-content.json",
+    "spec-dataset.json": "https://langlide.com/files/LLD-SS27/spec-dataset.json",
+    "tender-spec-en.docx": "https://langlide.com/files/LLD-SS27/tender-spec-en.docx",
+    "tender-spec-zh.docx": "https://langlide.com/files/LLD-SS27/tender-spec-zh.docx",
+    "zh.md": "https://langlide.com/files/LLD-SS27/zh.md",
+    "zh.pdf": "https://langlide.com/files/LLD-SS27/zh.pdf"
+   },
+   "photometry": {
+    "distribution": "Type III-M",
+    "peak_cd": 6991.1,
+    "ulor_pct": 0.0,
+    "roadway_estimates": [
+     {
+      "layout_zh": "中央分隔带双臂（单幅）",
+      "layout_en": "Median Twin-Arm (1 Carriageway)",
+      "road_width_m": 7.5,
+      "spacing_m": 26.0,
+      "e_avg_lx": 22.5,
+      "u0": 0.81
+     },
+     {
+      "layout_zh": "双侧分车带对称（主车道）",
+      "layout_en": "Opposite Twin-Arm (Divider)",
+      "road_width_m": 10.5,
+      "spacing_m": 26.0,
+      "e_avg_lx": 38.4,
+      "u0": 0.79
+     },
+     {
+      "layout_zh": "双侧分车带交错（主车道）",
+      "layout_en": "Staggered Twin-Arm (Divider)",
+      "road_width_m": 9.0,
+      "spacing_m": 29.9,
+      "e_avg_lx": 33.5,
+      "u0": 0.82
+     }
+    ]
+   }
+  },
+  {
    "code": "LLD-IS24",
    "category": "integrated-solar",
    "pillar": "lighting",
@@ -2014,7 +2361,7 @@
    "standard_en": "Apply GB 55011-2021 and the applicable provisions of CJJ 45-2015 to road lighting. Check structural actions and steel design under GB 55001, GB 50009 and GB 50017. Inspect galvanizing under GB/T 13912-2020.",
    "url_zh": "https://langlide.com/products/integrated-solar/is24-dj-8m-type-iii-m",
    "url_en": "https://langlide.com/en/products/integrated-solar/is24-dj-8m-type-iii-m",
-   "generation": "106",
+   "generation": "107",
    "p": {
     "height": 8,
     "arm": 0.45,
@@ -2128,7 +2475,7 @@
    "standard_en": "GB 55001-2021, GB 55003-2021, GB 50009-2012, GB 50017-2017, GB 50007-2011, CJJ 45-2015, CJJ 89-2012, GB/T 24460-2025, GB/T 26849-2025, GB/T 13912-2020, GB/T 4208-2017",
    "url_zh": "https://langlide.com/products/integrated-solar/is25-yzct-6m-type-ii-m",
    "url_en": "https://langlide.com/en/products/integrated-solar/is25-yzct-6m-type-ii-m",
-   "generation": "106",
+   "generation": "107",
    "p": {
     "height": 6,
     "arm": 0.55,
@@ -2248,7 +2595,7 @@
    "standard_en": "CJJ 45-2015, CJJ 89-2012, GB 55001-2021, GB 55003-2021, GB 55006-2021, GB 55008-2021, GB 50009-2012, GB 50017-2017, GB 50205-2020, GB/T 13912-2020, GB/T 7000.1-2023, GB 7000.203-2013, GB/T 4208, GB/T 5700-2023, IEC 61215, IEC 62619, GB 50169-2016",
    "url_zh": "https://langlide.com/products/integrated-solar/is26-5m-vertical-socket",
    "url_en": "https://langlide.com/en/products/integrated-solar/is26-5m-vertical-socket",
-   "generation": "106",
+   "generation": "107",
    "p": {
     "height": 5,
     "arm": 0.32,
@@ -2364,7 +2711,7 @@
    "standard_en": "CJJ 45-2015, CJJ 89-2012, GB 55001-2021, GB 55003-2021, GB 55006-2021, GB 50009-2012, GB 50017-2017, GB 50205-2020, GB/T 13912-2020, GB/T 7000.1-2023, GB 7000.203-2013, GB/T 5700-2023, GB/T 4208, IEC 61215, IEC 61730, IEC 62619, IESNA LM-63-2019",
    "url_zh": "https://langlide.com/products/integrated-solar/secondary-road-forward-throw",
    "url_en": "https://langlide.com/en/products/integrated-solar/secondary-road-forward-throw",
-   "generation": "106",
+   "generation": "107",
    "p": {
     "height": 7,
     "arm": 0.65,
@@ -2441,13 +2788,13 @@
    "photometry": {
     "distribution": "Type III-M",
     "peak_cd": 7589.5,
-    "ulor_pct": 0.0,
+    "ulor_pct": 0,
     "roadway_estimates": [
      {
       "layout_zh": "单侧布灯（标称工况）",
       "layout_en": "Single-Sided (Nominal)",
-      "road_width_m": 8.0,
-      "spacing_m": 21.0,
+      "road_width_m": 8,
+      "spacing_m": 21,
       "e_avg_lx": 39.4,
       "u0": 0.72
      },
@@ -2455,8 +2802,8 @@
       "layout_zh": "双侧对称布灯",
       "layout_en": "Opposite Layout",
       "road_width_m": 10.8,
-      "spacing_m": 21.0,
-      "e_avg_lx": 70.0,
+      "spacing_m": 21,
+      "e_avg_lx": 70,
       "u0": 0.68
      },
      {
@@ -2480,7 +2827,7 @@
    "standard_en": "GB 55001 General Code for Engineering Structures, GB 50009 Load Code for the Design of Building Structures, GB 50017 Standard for Design of Steel Structures, CJJ 45 Standard for Lighting Design of Urban Roads, CJJ 89 Code for Construction and Acceptance of Urban Road Lighting Engineering, GB/T 13912 Hot Dip Galvanized Coatings on Fabricated Iron and Steel Articles, GB/T 4208 Degrees of Protection Provided by Enclosures (IP Code), GB/T 20138 Degrees of Protection Provided by Enclosures for Electrical Equipment Against External Mechanical Impacts (IK Code)",
    "url_zh": "https://langlide.com/products/garden-light/gl23-pedestrian",
    "url_en": "https://langlide.com/en/products/garden-light/gl23-pedestrian",
-   "generation": "106",
+   "generation": "107",
    "p": {
     "height": 3.5,
     "arm": 0.45,
@@ -2598,7 +2945,7 @@
    "standard_en": "CJJ 45-2015, CJJ 89-2012",
    "url_zh": "https://langlide.com/products/garden-light/gl24-campus",
    "url_en": "https://langlide.com/en/products/garden-light/gl24-campus",
-   "generation": "106",
+   "generation": "107",
    "p": {
     "height": 5,
     "arm": 0.35,
@@ -2718,7 +3065,7 @@
    "standard_en": "GB 55001-2021, GB 50009-2012, GB 55006-2021, GB 50017-2017, GB 55003-2021, GB 50007-2011, GB 55008-2021, GB 50204-2015, GB/T 13912-2020, GB/T 7000.1-2023, GB 7000.203-2013, GB/T 4208, GB/T 20138-2023, ANSI/IES LM-63-19, GB/T 5700-2023, GB 55024-2022, GB 50169-2016",
    "url_zh": "https://langlide.com/products/garden-light/gl25-wetland-boardwalk",
    "url_en": "https://langlide.com/en/products/garden-light/gl25-wetland-boardwalk",
-   "generation": "106",
+   "generation": "107",
    "p": {
     "height": 3,
     "wall": 3,
@@ -2834,7 +3181,7 @@
    "standard_en": "CJJ 45-2015, CJJ 89-2012, GB 55001-2021, GB 50009-2012, GB 55003-2021, GB 55006-2021, GB 50017-2017, GB/T 13912-2020, GB/T 9286-2021, GB/T 7000.1-2023, GB 7000.203-2013, GB/T 4208, GB/T 20138-2023, GB/T 5700-2023, GB 50169-2016",
    "url_zh": "https://langlide.com/products/garden-light/heritage-square-lantern",
    "url_en": "https://langlide.com/en/products/garden-light/heritage-square-lantern",
-   "generation": "106",
+   "generation": "107",
    "p": {
     "height": 4,
     "wall": 3,
@@ -2909,13 +3256,13 @@
    "photometry": {
     "distribution": "Type VS",
     "peak_cd": 2842.4,
-    "ulor_pct": 0.0,
+    "ulor_pct": 0,
     "roadway_estimates": [
      {
       "layout_zh": "单侧布灯（标称工况）",
       "layout_en": "Single-Sided (Nominal)",
-      "road_width_m": 4.0,
-      "spacing_m": 11.0,
+      "road_width_m": 4,
+      "spacing_m": 11,
       "e_avg_lx": 41.6,
       "u0": 0.65
      },
@@ -2923,7 +3270,7 @@
       "layout_zh": "双侧对称布灯",
       "layout_en": "Opposite Layout",
       "road_width_m": 5.4,
-      "spacing_m": 11.0,
+      "spacing_m": 11,
       "e_avg_lx": 76.3,
       "u0": 0.86
      },
