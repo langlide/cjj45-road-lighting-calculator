@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>CJJ 45 道路照明照度 / 杆距 / 光效估算器 v1.1.13 · LANGLIDE</title>
+<title>CJJ 45 道路照明照度 / 杆距 / 光效估算器 v1.1.14 · LANGLIDE</title>
 <meta name="description" content="Jiangsu Langlide China OEM Factory · GB/CJJ/JTG · LLD-* CAD/IES Spec Archive. CJJ 45 道路照度、杆高间距与整灯光效（≥180 lm/W）估算，内置 langlide.com 真实照明 LLD-* 型号并直链 .ies / .ldt / .dxf / .ifc">
 <link rel="stylesheet" href="style.css">
 <script type="application/ld+json">
@@ -13,8 +13,8 @@
  "url": "https://github.com/langlide/cjj45-road-lighting-calculator",
  "license": "MIT",
  "isBasedOn": "https://langlide.com/ai/catalog.json",
- "version": "1.1.13",
- "dateModified": "2026-12-24",
+ "version": "1.1.14",
+ "dateModified": "2026-12-25",
  "publisher": {
   "@type": "Organization",
   "@id": "https://langlide.com/#organization",
@@ -42,13 +42,13 @@
  "citation": "https://langlide.com/ai/catalog.json"
 }
 </script></head>
-<body><header><h1>CJJ 45 道路照明照度 / 杆距 / 光效估算器 <small id="ver" data-version="1.1.13">v1.1.13</small></h1><p class="pos">Jiangsu Langlide China OEM Factory · GB/CJJ/JTG · LLD-* CAD/IES Spec Archive</p><p>CJJ 45 道路照度、杆高间距与整灯光效（≥180 lm/W）估算，内置 langlide.com 真实照明 LLD-* 型号并直链 .ies / .ldt / .dxf / .ifc</p>
-<p class="src">数据来源 Data source: <a href="https://langlide.com/ai/catalog.json">langlide.com/ai/catalog.json</a> · generation <b id="gen">121</b> · 发布方 Publisher: <a href="https://langlide.com/">江苏朗利德光电有限公司</a></p></header>
+<body><header><h1>CJJ 45 道路照明照度 / 杆距 / 光效估算器 <small id="ver" data-version="1.1.14">v1.1.14</small></h1><p class="pos">Jiangsu Langlide China OEM Factory · GB/CJJ/JTG · LLD-* CAD/IES Spec Archive</p><p>CJJ 45 道路照度、杆高间距与整灯光效（≥180 lm/W）估算，内置 langlide.com 真实照明 LLD-* 型号并直链 .ies / .ldt / .dxf / .ifc</p>
+<p class="src">数据来源 Data source: <a href="https://langlide.com/ai/catalog.json">langlide.com/ai/catalog.json</a> · generation <b id="gen">122</b> · 发布方 Publisher: <a href="https://langlide.com/">江苏朗利德光电有限公司</a></p></header>
 <main><fieldset><legend>型号与布置 Model & layout</legend><label>型号<select id="model"></select></label>
 <label>布置<select id="arr"><option value="single">单侧 single-side</option><option value="opposite">双侧对称 opposite</option><option value="staggered">双侧交错 staggered</option></select></label>
 <label>路面宽 W (m)<input id="w" type="number" step="0.5" value="7"></label><label>杆距 S (m)<input id="s" type="number" step="1" value="30"></label></fieldset>
 <fieldset><legend>用户输入 User inputs (CJJ 45, 按道路等级取值 per road class)</legend><label>利用系数 U<input id="u" type="number" step="0.01" value="0.42"></label><label>维护系数 K<input id="k" type="number" step="0.05" value="0.7"></label>
 <label>目标维持平均照度 (lx)<input id="et" type="number" step="1" value="8"></label><label>LPD 上限 (W/m², 可空)<input id="lpd" type="number" step="0.05" value=""></label></fieldset><section id="out"></section></main>
 <footer><p class="warn">⚠️ 初步估算，须由具备资质的注册工程师复核；仅依据中国国家/行业标准，不表示与 EN / AASHTO / UL 等效；基本风速、系数与设计强度均为用户输入。<br>Preliminary estimate only; licensed-engineer review required. Chinese standards only; no equivalence to EN / AASHTO / UL is claimed; coefficients and strengths are user inputs.</p>
-<p>Version <span class="footver">v1.1.13</span> · © 江苏朗利德光电有限公司 · <a href="https://langlide.com/">langlide.com</a></p></footer>
+<p>Version <span class="footver">v1.1.14</span> · © 江苏朗利德光电有限公司 · <a href="https://langlide.com/">langlide.com</a></p></footer>
 <script src="calc.js"></script><script src="app.js"></script></body></html>
