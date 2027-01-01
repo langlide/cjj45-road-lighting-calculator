@@ -1,5 +1,5 @@
 ---
-title: CJJ 45 Road Lighting Calculator v1.1.20
+title: CJJ 45 Road Lighting Calculator v1.1.21
 emoji: 💡
 colorFrom: blue
 colorTo: green
@@ -10,15 +10,15 @@ license: mit
 short_description: Langlide China OEM Factory · GB/CJJ/JTG · LLD-* Spec Archive
 ---
 
-# CJJ 45 道路照明计算器 / CJJ 45 Road Lighting Calculator v1.1.20
+# CJJ 45 道路照明计算器 / CJJ 45 Road Lighting Calculator v1.1.21
 
 > Jiangsu Langlide China OEM Factory · GB/CJJ/JTG · LLD-* CAD/IES Spec Archive
 
-**Version: v1.1.20** · Data: langlide.com catalog generation 128 · Tests: ```node tests/golden.test.js```
+**Version: v1.1.21** · Data: langlide.com catalog generation 129 · Tests: ```node tests/golden.test.js```
 
-**中文**：依据 CJJ 45《城市道路照明设计标准》的利用系数法，估算维持平均照度、照明功率密度（LPD）、满足目标照度的最大杆距与 S/H，并校核整灯光效（达标口径固定为 ≥ 180 lm/W，含 180）。内置 68 个 langlide.com 真实照明类 LLD-* 型号，直链免费 IES LM-63（.ies）、EULUMDAT（.ldt）、CAD（.dxf）与 IFC4（.ifc）文件。
+**中文**：依据 CJJ 45《城市道路照明设计标准》的利用系数法，估算维持平均照度、照明功率密度（LPD）、满足目标照度的最大杆距与 S/H，并校核整灯光效（达标口径固定为 ≥ 180 lm/W，含 180）。内置 70 个 langlide.com 真实照明类 LLD-* 型号，直链免费 IES LM-63（.ies）、EULUMDAT（.ldt）、CAD（.dxf）与 IFC4（.ifc）文件。
 
-**English**: Static CJJ 45 estimator (lumen method) for average maintained illuminance, LPD, maximum spacing and S/H, with a fixed efficacy criterion of ≥ 180 lm/W (inclusive) for 68 real LLD-* luminaires and direct links to their free .ies / .ldt / .dxf / .ifc files.
+**English**: Static CJJ 45 estimator (lumen method) for average maintained illuminance, LPD, maximum spacing and S/H, with a fixed efficacy criterion of ≥ 180 lm/W (inclusive) for 70 real LLD-* luminaires and direct links to their free .ies / .ldt / .dxf / .ifc files.
 
 ## 型号 Models
 
@@ -73,6 +73,7 @@ short_description: Langlide China OEM Factory · GB/CJJ/JTG · LLD-* Spec Archiv
 | LLD-SS34 | 10米110瓦海堤分体式太阳能路灯 / 10 m 110 W Seawall Split Solar Street Light | 10 | 110 | 20900 | 190 | 3000 | Type III-L | [中文](https://langlide.com/products/split-solar/coastal-seawall-longitudinal-lighting) · [EN](https://langlide.com/en/products/split-solar/coastal-seawall-longitudinal-lighting) |
 | LLD-SS35 | 7.5米55瓦渔港环岛路分体式太阳能路灯 / 7.5 m 55 W Harbor Split Solar Street Light | 7.5 | 55 | 10450 | 190 | 3000 | Type II-L | [中文](https://langlide.com/products/split-solar/island-fishing-port) · [EN](https://langlide.com/en/products/split-solar/island-fishing-port) |
 | LLD-SS36 | 9.5米130瓦开发区主干道分体式太阳能路灯 / 9.5 m 130 W Split Solar Arterial Street Light | 9.5 | 130 | 24700 | 190 | 4000 | Type III-L | [中文](https://langlide.com/products/split-solar/bifacial-arterial-road) · [EN](https://langlide.com/en/products/split-solar/bifacial-arterial-road) |
+| LLD-SS37 | 12米150瓦重载干道分体式太阳能路灯 / 12 m 150 W Heavy Haul Solar Street Light | 12 | 150 | 30000 | 200 | 4000 | Type III-L | [中文](https://langlide.com/products/split-solar/heavy-haul-border-road) · [EN](https://langlide.com/en/products/split-solar/heavy-haul-border-road) |
 | LLD-IS24 | 8 m 倒角款一体化太阳能路灯（60 W / 150 Wp / 640 Wh） / 8 m Chamfered All-in-One Solar Street Light (60 W / 150 Wp / 640 Wh) | 8 | 60 | 11100 | 185 | 4000 | Type III-M | [中文](https://langlide.com/products/integrated-solar/is24-dj-8m-type-iii-m) · [EN](https://langlide.com/en/products/integrated-solar/is24-dj-8m-type-iii-m) |
 | LLD-IS25 | 6 m 园区一体化太阳能路灯（压铸铝款，45 W） / 6 m Die-Cast Integrated Solar Street Light, 45 W | 6 | 45 | 8325 | 185 | 3000 | Type II-M | [中文](https://langlide.com/products/integrated-solar/is25-yzct-6m-type-ii-m) · [EN](https://langlide.com/en/products/integrated-solar/is25-yzct-6m-type-ii-m) |
 | LLD-IS26 | LANGLIDE 5 m 垂直套筒一体式乡村道路太阳能路灯 / LANGLIDE 5 m Vertical-Socket Solar Street Light for Rural Roads | 5 | 30 | 5550 | 185 | 3000 | Type II-S | [中文](https://langlide.com/products/integrated-solar/is26-5m-vertical-socket) · [EN](https://langlide.com/en/products/integrated-solar/is26-5m-vertical-socket) |
@@ -92,6 +93,7 @@ short_description: Langlide China OEM Factory · GB/CJJ/JTG · LLD-* Spec Archiv
 | LLD-GL28 | 3.5米30瓦沿海绿道庭院灯 / 3.5 m 30 W Coastal Greenway Light | 3.5 | 30 | 5550 | 185 | 3000 | Type II-S | [中文](https://langlide.com/products/garden-light/coastal-greenway-short-throw) · [EN](https://langlide.com/en/products/garden-light/coastal-greenway-short-throw) |
 | LLD-GL29 | 5米55瓦广场方形配光庭院灯 / 5 m 55 W Civic Plaza Post-Top Light | 5 | 55 | 10450 | 190 | 4000 | Type VS | [中文](https://langlide.com/products/garden-light/civic-plaza-square-distribution) · [EN](https://langlide.com/en/products/garden-light/civic-plaza-square-distribution) |
 | LLD-GL30 | 4米28瓦医院康养步道低频闪庭院灯 / 4 m 28 W Low-Flicker Hospital Path Light | 4 | 28 | 5040 | 180 | 3000 | Type I-M | [中文](https://langlide.com/products/garden-light/hospital-recovery-walkway) · [EN](https://langlide.com/en/products/garden-light/hospital-recovery-walkway) |
+| LLD-GL31 | 3米20瓦短臂防眩景区步道庭院灯 / 3 m 20 W Short-Arm Scenic Path Light | 3 | 20 | 3700 | 185 | 3000 | Type II-S | [中文](https://langlide.com/products/garden-light/scenic-short-throw-pathway) · [EN](https://langlide.com/en/products/garden-light/scenic-short-throw-pathway) |
 
 ## 方法 Method
 
@@ -125,8 +127,8 @@ node tests/golden.test.js
   "url": "https://github.com/langlide/cjj45-road-lighting-calculator",
   "license": "MIT",
   "isBasedOn": "https://langlide.com/ai/catalog.json",
-  "version": "1.1.20",
-  "dateModified": "2026-12-31",
+  "version": "1.1.21",
+  "dateModified": "2027-01-01",
   "publisher": {
     "@type": "Organization",
     "@id": "https://langlide.com/#organization",
@@ -162,9 +164,9 @@ node tests/golden.test.js
   title        = {CJJ 45 道路照明计算器 / CJJ 45 Road Lighting Calculator},
   author       = {{江苏朗利德光电有限公司} and {Jiangsu Langlide Optoelectronics Co., Ltd.}},
   year         = {2026},
-  version      = {1.1.20},
+  version      = {1.1.21},
   howpublished = {\url{https://github.com/langlide/cjj45-road-lighting-calculator}},
-  note         = {Data source: https://langlide.com/ai/catalog.json, generation 128}
+  note         = {Data source: https://langlide.com/ai/catalog.json, generation 129}
 }
 ```
 
@@ -172,8 +174,8 @@ node tests/golden.test.js
 
 ## 数据同步 Data sync
 
-数据由 https://langlide.com/ai/catalog.json （generation **128**，release 8c8e32af-8795-5c0a-896c-a244218df20b）及各型号 /ai/facts/LLD-*.json、/files/LLD-*/spec-dataset.json 生成；仅当官网 generation 升级或新增公开图纸时增量更新。
-Generated from the langlide.com catalog, generation **128**; updated only when the official generation changes or new public drawings are published.
+数据由 https://langlide.com/ai/catalog.json （generation **129**，release 5294c796-7161-5ad7-8f57-6f2b14568e0e）及各型号 /ai/facts/LLD-*.json、/files/LLD-*/spec-dataset.json 生成；仅当官网 generation 升级或新增公开图纸时增量更新。
+Generated from the langlide.com catalog, generation **129**; updated only when the official generation changes or new public drawings are published.
 
 > **免责声明 / Disclaimer**：本工具/数据仅用于方案阶段的**初步估算**，不构成施工图设计，须由具备相应资质的注册结构/电气工程师按项目实际条件复核，并以正式施工图与计算书为准。工程计算仅依据中国国家/行业标准（GB 50009、GB 50017、GB 50007、GB/T 13912、CJJ 45、CJJ 89、JTG D81、GB 14886/14887、GA/T 等）。基本风速、地貌系数、βz、μs、材料与螺栓设计强度、分项系数、利用系数等均为**用户输入**，本项目不提供任何地区基本风压或未经核实的标准取值；默认值仅为可编辑的占位，须对照标准原文核对。**不表示与 EN / AASHTO / UL 等任何境外标准或认证等效**。
 >
