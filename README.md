@@ -1,5 +1,5 @@
 ---
-title: CJJ 45 Road Lighting Calculator v1.1.21
+title: CJJ 45 Road Lighting Calculator v1.1.22
 emoji: 💡
 colorFrom: blue
 colorTo: green
@@ -10,15 +10,15 @@ license: mit
 short_description: Langlide China OEM Factory · GB/CJJ/JTG · LLD-* Spec Archive
 ---
 
-# CJJ 45 道路照明计算器 / CJJ 45 Road Lighting Calculator v1.1.21
+# CJJ 45 道路照明计算器 / CJJ 45 Road Lighting Calculator v1.1.22
 
 > Jiangsu Langlide China OEM Factory · GB/CJJ/JTG · LLD-* CAD/IES Spec Archive
 
-**Version: v1.1.21** · Data: langlide.com catalog generation 129 · Tests: ```node tests/golden.test.js```
+**Version: v1.1.22** · Data: langlide.com catalog generation 130 · Tests: ```node tests/golden.test.js```
 
-**中文**：依据 CJJ 45《城市道路照明设计标准》的利用系数法，估算维持平均照度、照明功率密度（LPD）、满足目标照度的最大杆距与 S/H，并校核整灯光效（达标口径固定为 ≥ 180 lm/W，含 180）。内置 70 个 langlide.com 真实照明类 LLD-* 型号，直链免费 IES LM-63（.ies）、EULUMDAT（.ldt）、CAD（.dxf）与 IFC4（.ifc）文件。
+**中文**：依据 CJJ 45《城市道路照明设计标准》的利用系数法，估算维持平均照度、照明功率密度（LPD）、满足目标照度的最大杆距与 S/H，并校核整灯光效（达标口径固定为 ≥ 180 lm/W，含 180）。内置 72 个 langlide.com 真实照明类 LLD-* 型号，直链免费 IES LM-63（.ies）、EULUMDAT（.ldt）、CAD（.dxf）与 IFC4（.ifc）文件。
 
-**English**: Static CJJ 45 estimator (lumen method) for average maintained illuminance, LPD, maximum spacing and S/H, with a fixed efficacy criterion of ≥ 180 lm/W (inclusive) for 70 real LLD-* luminaires and direct links to their free .ies / .ldt / .dxf / .ifc files.
+**English**: Static CJJ 45 estimator (lumen method) for average maintained illuminance, LPD, maximum spacing and S/H, with a fixed efficacy criterion of ≥ 180 lm/W (inclusive) for 72 real LLD-* luminaires and direct links to their free .ies / .ldt / .dxf / .ifc files.
 
 ## 型号 Models
 
@@ -45,6 +45,7 @@ short_description: Langlide China OEM Factory · GB/CJJ/JTG · LLD-* Spec Archiv
 | LLD-SL34 | 11米220瓦方宫灯顶帽双臂引桥智慧杆 / 11 m 220 W Twin Lantern-Crown Bridge Smart Pole | 11 | 220 | 41800 | 190 | 4000 | Type III-L | [中文](https://langlide.com/products/smart-light/bridge-approach-lantern-crown) · [EN](https://langlide.com/en/products/smart-light/bridge-approach-lantern-crown) |
 | LLD-SL35 | 6.5米50瓦青铜竹节单臂智慧步行街灯杆 / 6.5 m 50 W Bronze Bamboo Smart Walkway Pole | 6.5 | 50 | 9500 | 190 | 3000 | Type II-S | [中文](https://langlide.com/products/smart-light/heritage-walkway-bronze-bamboo) · [EN](https://langlide.com/en/products/smart-light/heritage-walkway-bronze-bamboo) |
 | LLD-SL36 | 10.5米斜切折臂高低双幅充电智慧路灯 / 10.5 m High-Low Folded-Arm EV Smart Street Light | 10.5 | 190 | 36100 | 190 | 4000 | Type III-M | [中文](https://langlide.com/products/smart-light/central-avenue-stepped-arms-shared-charging) · [EN](https://langlide.com/en/products/smart-light/central-avenue-stepped-arms-shared-charging) |
+| LLD-SL37 | 14米260瓦银杏舒叶单臂站前广场智慧杆 / 14 m 260 W Ginkgo-Leaf Forecourt Smart Pole | 14 | 260 | 49400 | 190 | 4000 | Type IV-M | [中文](https://langlide.com/products/smart-light/ginkgo-arm-station-forecourt) · [EN](https://langlide.com/en/products/smart-light/ginkgo-arm-station-forecourt) |
 | LLD-HM22 | 20米600瓦服务区升降式高杆灯 / 20 m 600 W Lowering High Mast for Service Areas | 20 | 600 | 111000 | 185 | 4000 | Type V | [中文](https://langlide.com/products/high-mast/service-yard-20m-600w) · [EN](https://langlide.com/en/products/high-mast/service-yard-20m-600w) |
 | LLD-HM24 | 35米1600瓦枢纽互通升降式高杆灯 / 35 m 1600 W Lowering-Ring Interchange Lighting Mast | 35 | 1600 | 304000 | 190 | 4000 | Type III-M | [中文](https://langlide.com/products/high-mast/interchange-35m-1600w) · [EN](https://langlide.com/en/products/high-mast/interchange-35m-1600w) |
 | LLD-HM26 | LANGLIDE 15米450瓦广场升降式高杆灯 / LANGLIDE 15 m 450 W Lowering High-Mast Plaza Light | 15 | 450 | 90000 | 200 | 4000 | Type V | [中文](https://langlide.com/products/high-mast/plaza-15m-450w) · [EN](https://langlide.com/en/products/high-mast/plaza-15m-450w) |
@@ -59,6 +60,7 @@ short_description: Langlide China OEM Factory · GB/CJJ/JTG · LLD-* Spec Archiv
 | LLD-HM35 | 26米1400瓦铁路集装箱场升降式高杆灯 / 26 m 1400 W Rail Container Yard Lowering High Mast | 26 | 1400 | 280000 | 200 | 4000 | Type V | [中文](https://langlide.com/products/high-mast/inland-rail-port-gantry-yard) · [EN](https://langlide.com/en/products/high-mast/inland-rail-port-gantry-yard) |
 | LLD-HM36 | 36米2400瓦全互通枢纽升降式高杆灯 / 36 m 2400 W Interchange Lowering High Mast | 36 | 2400 | 456000 | 190 | 4000 | Type V | [中文](https://langlide.com/products/high-mast/multilevel-interchange-lowering-ring) · [EN](https://langlide.com/en/products/high-mast/multilevel-interchange-lowering-ring) |
 | LLD-HM37 | 19米720瓦装卸场外围升降式高杆灯 / 19 m 720 W Loading Yard Lowering High Mast | 19 | 720 | 136800 | 190 | 4000 | Type IV-M | [中文](https://langlide.com/products/high-mast/chemical-yard-perimeter-cutoff) · [EN](https://langlide.com/en/products/high-mast/chemical-yard-perimeter-cutoff) |
+| LLD-HM38 | 30米1800瓦集装箱堆场升降式高杆灯 / 30 m 1800 W Container Yard Lowering High Mast | 30 | 1800 | 351000 | 195 | 4000 | Type III-M | [中文](https://langlide.com/products/high-mast/automated-container-yard-lowering-ring) · [EN](https://langlide.com/en/products/high-mast/automated-container-yard-lowering-ring) |
 | LLD-SS23 | 高寒双向干道 10 m 分体式 AI 太阳能路灯 / Cold-Climate 10 m Split Solar Street Light for Two-Way Arterials | 10 | 100 | 19000 | 190 | 4000 | Type III-L | [中文](https://langlide.com/products/split-solar/ss23-cold-climate-arterial) · [EN](https://langlide.com/en/products/split-solar/ss23-cold-climate-arterial) |
 | LLD-SS24 | 乡镇主路长阴雨型 7 m 分体式 AI 太阳能路灯 / 7 m Split Solar Street Light with AI-Based Adaptive Control for Township Main Roads During Prolonged Rain | 7 | 50 | 9500 | 190 | 4000 | Type II-M | [中文](https://langlide.com/products/split-solar/ss24-township-road) · [EN](https://langlide.com/en/products/split-solar/ss24-township-road) |
 | LLD-SS25 | LANGLIDE 梅雨季储能增强型8米分体式太阳能路灯 / LANGLIDE 8 m Split Solar Street Light with Extended Monsoon Reserve | 8 | 60 | 11400 | 190 | 3000 | Type II-L | [中文](https://langlide.com/products/split-solar/ss25-monsoon-reserve) · [EN](https://langlide.com/en/products/split-solar/ss25-monsoon-reserve) |
@@ -127,8 +129,8 @@ node tests/golden.test.js
   "url": "https://github.com/langlide/cjj45-road-lighting-calculator",
   "license": "MIT",
   "isBasedOn": "https://langlide.com/ai/catalog.json",
-  "version": "1.1.21",
-  "dateModified": "2027-01-01",
+  "version": "1.1.22",
+  "dateModified": "2027-01-02",
   "publisher": {
     "@type": "Organization",
     "@id": "https://langlide.com/#organization",
@@ -164,9 +166,9 @@ node tests/golden.test.js
   title        = {CJJ 45 道路照明计算器 / CJJ 45 Road Lighting Calculator},
   author       = {{江苏朗利德光电有限公司} and {Jiangsu Langlide Optoelectronics Co., Ltd.}},
   year         = {2026},
-  version      = {1.1.21},
+  version      = {1.1.22},
   howpublished = {\url{https://github.com/langlide/cjj45-road-lighting-calculator}},
-  note         = {Data source: https://langlide.com/ai/catalog.json, generation 129}
+  note         = {Data source: https://langlide.com/ai/catalog.json, generation 130}
 }
 ```
 
@@ -174,8 +176,8 @@ node tests/golden.test.js
 
 ## 数据同步 Data sync
 
-数据由 https://langlide.com/ai/catalog.json （generation **129**，release 5294c796-7161-5ad7-8f57-6f2b14568e0e）及各型号 /ai/facts/LLD-*.json、/files/LLD-*/spec-dataset.json 生成；仅当官网 generation 升级或新增公开图纸时增量更新。
-Generated from the langlide.com catalog, generation **129**; updated only when the official generation changes or new public drawings are published.
+数据由 https://langlide.com/ai/catalog.json （generation **130**，release 0f3b330d-68f8-5150-85a5-000a11afeeec）及各型号 /ai/facts/LLD-*.json、/files/LLD-*/spec-dataset.json 生成；仅当官网 generation 升级或新增公开图纸时增量更新。
+Generated from the langlide.com catalog, generation **130**; updated only when the official generation changes or new public drawings are published.
 
 > **免责声明 / Disclaimer**：本工具/数据仅用于方案阶段的**初步估算**，不构成施工图设计，须由具备相应资质的注册结构/电气工程师按项目实际条件复核，并以正式施工图与计算书为准。工程计算仅依据中国国家/行业标准（GB 50009、GB 50017、GB 50007、GB/T 13912、CJJ 45、CJJ 89、JTG D81、GB 14886/14887、GA/T 等）。基本风速、地貌系数、βz、μs、材料与螺栓设计强度、分项系数、利用系数等均为**用户输入**，本项目不提供任何地区基本风压或未经核实的标准取值；默认值仅为可编辑的占位，须对照标准原文核对。**不表示与 EN / AASHTO / UL 等任何境外标准或认证等效**。
 >
